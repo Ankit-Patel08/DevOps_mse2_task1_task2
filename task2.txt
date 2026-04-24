@@ -1,0 +1,21 @@
+ankit08@Ankit:~$ cd ~
+ankit08@Ankit:~$ touch index.html
+ankit08@Ankit:~$ echo "<h1>This is the task 2 for the MSE_2 exam<h1>" index.html
+<h1>This is the task 2 for the MSE_2 exam<h1> index.html
+ankit08@Ankit:~$ ls -l index.html
+-rw-r--r-- 1 ankit08 ankit08 0 Apr 24 05:49 index.html
+ankit08@Ankit:~$ chmod 777 index.html
+ankit08@Ankit:~$ ls -l index.html
+-rwxrwxrwx 1 ankit08 ankit08 0 Apr 24 05:49 index.html
+ankit08@Ankit:~$ getent group www-data
+www-data:x:33:
+ankit08@Ankit:~$ sudo chown www-data:www-data index.html
+[sudo] password for ankit08:
+ankit08@Ankit:~$ chmod 755 index.html
+chmod: changing permissions of 'index.html': Operation not permitted
+ankit08@Ankit:~$ ls -l index.html
+-rwxrwxrwx 1 www-data www-data 0 Apr 24 05:49 index.html
+ankit08@Ankit:~$ sudo chmod 755 index.html
+ankit08@Ankit:~$ la -l index.html
+-rwxr-xr-x 1 www-data www-data 0 Apr 24 05:49 index.html
+ankit08@Ankit:~$
